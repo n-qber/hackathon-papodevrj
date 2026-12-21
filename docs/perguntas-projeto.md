@@ -6,6 +6,8 @@
 
 **Resposta:**
 
+Comecei procurando dados atuais da segurança pública no Anuário Brasileiro de Segurança Pública 2026. Ele mostra vários problemas crescendo ao mesmo tempo: 38.986 registros de maus-tratos (alta de 106,1% desde 2021), 4.549 de bullying (alta de 68,2%), 4.063 vítimas de imagens de abuso sexual infantil na internet (alta de 25,3%) e 84.388 vítimas de estupro e estupro de vulnerável (B1). Não é possível resolver todos de uma vez, então procurei aquele em que a tecnologia pode ajudar de forma concreta. Escolhi a violência sexual contra crianças e adolescentes pelos números abaixo.
+
 Quando se fala em segurança pública e criança, a imagem comum é a do estranho na rua ou na internet. Os dados mostram outra coisa. Em 2025, o Brasil registrou 84.388 vítimas de estupro e estupro de vulnerável, e 60,3% delas tinham até 13 anos. Quando a vítima tem até 13 anos, 96,1% dos autores são familiares (59,2%) ou conhecidos (36,9%) (B1). O estupro de vulnerável acontece na residência em 64,9% dos registros (B2). Nas denúncias ao Disque 100, a casa da vítima aparece muito à frente da internet como local da violação (B7).
 
 A internet também pesa, mas mistura os dois mundos. Uma em cada cinco pessoas de 12 a 17 anos sofreu violência sexual facilitada pela tecnologia em um ano, e em metade dos casos o autor já era conhecido (B3). E 20% dos usuários de 11 a 17 anos receberam mensagem ou pedido de conteúdo sexual (B6).
