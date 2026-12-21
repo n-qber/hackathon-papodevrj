@@ -18,7 +18,7 @@
 
 ## Prints do jogo
 
-O slide 6 usa estes prints, que o README, as respostas e a página do projeto também usam. Estão em `docs/imagens/`, em JPG de 1736x804:
+O slide 6 usa estes prints, que o README e as respostas também usam. Estão em `docs/imagens/`, em JPG de 1736x804:
 
 1. `01-vila.jpg`: a vila vista de cima, com a praça, a escola e o posto de saúde.
 2. `02-semaforo.jpg`: o manequim pintado na aula do semáforo, 17/17.

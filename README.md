@@ -4,7 +4,7 @@
 **Tema:** Segurança Pública  
 **Participante:** Nicolas Queiroz Bertozzo  
 **Área de atuação:** [PREENCHER: sua área, por exemplo Desenvolvimento de jogos / Full Stack]  
-**Formato da entrega:** Jogo no Roblox (experiência jogável) com página do projeto publicada na HostGator  
+**Formato da entrega:** Jogo no Roblox (experiência jogável)  
 **Pitch:** [PREENCHER: link do vídeo de até 1min30] ou descritivo com prints no [documento complementar](docs/perguntas-projeto.md#4-faça-o-pitch-do-seu-projeto)  
 **Perfil para divulgação em caso de premiação:** [PREENCHER: link do perfil]
 
@@ -14,13 +14,12 @@ No Brasil, a maior parte da violência sexual contra crianças acontece perto de
 
 **A Turma que Cuida** é um jogo no Roblox, a plataforma onde essas crianças e adolescentes já passam o tempo (B5, B19), que ensina a perceber uma situação de risco, dizer não, contar para um adulto de confiança e saber onde pedir ajuda (Disque 100, 190, Conselho Tutelar, SaferNet). É um roleplay de vida numa vila, o gênero que crianças já jogam, e o jogador é sempre **o amigo que ajuda**, nunca a vítima. O jogo julga a situação (segredo, presente em troca de algo, pedido de foto), nunca a pessoa, porque o risco quase sempre vem de alguém conhecido.
 
-O que foi entregue: um "Dia 1 na vila" jogável, com 6 missões encadeadas, festa de fim de dia e modo livre, mais uma página do projeto para pais e professores publicada na HostGator.
+O que foi entregue: um "Dia 1 na vila" jogável, com 6 missões encadeadas, festa de fim de dia e modo livre.
 
 ## Acesso à entrega
 
 - **Jogo no Roblox:** [PREENCHER: link da experiência publicada no Roblox]
 - **Arquivo do jogo (Roblox Studio):** [`jogo/a-turma-que-cuida.rbxl`](jogo/) neste repositório
-- **Página do projeto na HostGator:** [PREENCHER: endereço da página publicada]
 
 **Código-fonte:** [este repositório](.) (scripts em Luau dentro do arquivo `.rbxl` e exportados em [`jogo/src/`](jogo/src/))
 
@@ -28,7 +27,7 @@ O que foi entregue: um "Dia 1 na vila" jogável, com 6 missões encadeadas, fest
 
 **Identificação da versão:** [PREENCHER: link do commit enviado no e-mail, no formato https://github.com/n-qber/hackathon-papodevrj/commit/HASH]
 
-Esta é a versão que acompanha o primeiro e-mail de submissão. O jogo publicado no Roblox, a página na HostGator e este repositório ficam sem alterações e acessíveis de 21 a 25/12/2026, inclusive.
+Esta é a versão que acompanha o primeiro e-mail de submissão. O jogo publicado no Roblox e este repositório ficam sem alterações e acessíveis de 21 a 25/12/2026, inclusive.
 
 ## Funcionalidades e resultados
 
@@ -98,8 +97,6 @@ docs/
 jogo/
   a-turma-que-cuida.rbxl      Arquivo do jogo para o Roblox Studio
   src/                        Scripts em Luau exportados do Studio
-site/
-  index.html                  Página do projeto publicada na HostGator
 ```
 
 ## Documentação complementar

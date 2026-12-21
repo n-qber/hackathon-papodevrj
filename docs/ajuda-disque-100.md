@@ -108,7 +108,7 @@ Sofrimento emocional: CVV, ligue 188, gratuito e 24 horas.
 O texto “escute, acredite, a culpa não é dela” segue o que o documento de design já traz. Segue a cartilha do MPMG (B16) e a cartilha Proteção Digital (B15).
 
 ## Pontos a conferir
-Regras do Roblox sobre mostrar telefones e endereços de fora da plataforma dentro de uma experiência: a conferir antes de publicar. Se não for permitido, a versão do jogo mostra só “Ligue 100” e “190”, e o restante fica na tela para pais e professores fora do jogo (página do projeto).
+Regras do Roblox sobre mostrar telefones e endereços de fora da plataforma dentro de uma experiência: a conferir antes de publicar. Se não for permitido, a versão do jogo mostra só “Ligue 100” e “190”, e o restante fica no material para pais e professores, fora do jogo.
 
 Se a fala “Qualquer pessoa pode ligar” deve dizer explicitamente que crianças podem ligar sozinhas: as páginas do MDH dizem “qualquer pessoa”, sem citar idade. A conferir se o grupo quiser essa frase.
 
