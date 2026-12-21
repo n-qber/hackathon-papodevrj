@@ -10,7 +10,7 @@ Comecei procurando dados atuais da segurança pública no Anuário Brasileiro de
 
 Quando se fala em segurança pública e criança, a imagem comum é a do estranho na rua ou na internet. Os dados mostram outra coisa. Em 2025, o Brasil registrou 84.388 vítimas de estupro e estupro de vulnerável, e 60,3% delas tinham até 13 anos. Quando a vítima tem até 13 anos, 96,1% dos autores são familiares (59,2%) ou conhecidos (36,9%) (B1). O estupro de vulnerável acontece na residência em 64,9% dos registros (B2). Nas denúncias ao Disque 100, a casa da vítima aparece muito à frente da internet como local da violação (B7).
 
-A internet também pesa, mas mistura os dois mundos. Uma em cada cinco pessoas de 12 a 17 anos sofreu violência sexual facilitada pela tecnologia em um ano, e em metade dos casos o autor já era conhecido (B3). E 20% dos usuários de 11 a 17 anos receberam mensagem ou pedido de conteúdo sexual (B6).
+A internet também pesa, mas mistura os dois mundos. Uma em cada cinco pessoas de 12 a 17 anos sofreu violência sexual facilitada pela tecnologia em um ano, e em metade dos casos o autor já era conhecido (B3). E 20% dos usuários de 11 a 17 anos receberam mensagem ou pedido de conteúdo sexual (B6). As denúncias de imagens de abuso sexual infantil recebidas pela SaferNet chegaram a 63.214 em 2025, alta de 19,3% (B8).
 
 O ponto que mais me pegou foi o silêncio: 34% dos adolescentes que sofreram essa violência não contaram para ninguém, e o motivo mais citado foi não saber a quem recorrer (B3). Muitos não sabiam que aquilo era crime nem como denunciar (B3). Ou seja, uma parte do problema é falta de informação, e informação dá para levar até a criança.
 
@@ -20,7 +20,7 @@ Escolhi o Roblox porque é onde esse público já está: 70% dos usuários de in
 
 **Resposta:**
 
-**Quem é afetado e quem usa.** O público principal são crianças de 6 a 13 anos, a faixa com mais vítimas registradas (B1), jogando sozinhas ou com um adulto. O segundo público são pais, mães e professores, que têm uma tela própria com orientação de como acolher e onde denunciar. Adolescentes são o próximo passo (veja as limitações).
+**Quem é afetado e quem usa.** O público principal são crianças de 6 a 13 anos, a faixa com mais vítimas registradas (B1), jogando sozinhas ou com um adulto. O segundo público são pais, mães e professores, que têm uma tela própria com orientação de como acolher e onde pedir ajuda: Disque 100, 190, Conselho Tutelar, SaferNet Canal de Ajuda (B22), Instituto Teckids, que orienta mas não recebe denúncias (B23), e CVV para sofrimento emocional (B21). Adolescentes são o próximo passo (veja as limitações).
 
 **O que muda para essas pessoas.** O jogo ensina quatro coisas que as fontes apontam como as que mais faltam:
 
@@ -183,7 +183,7 @@ Datas de acesso conforme a pesquisa feita para o projeto entre 18 e 20/12/2026.
 - **Link ou identificação da fonte:** https://arquivos.safernet.org.br/pdfs/INDICADORES-DenunciasSaferNet2025.pdf
 - **Data de acesso:** 20/12/2026
 - **Informação utilizada:** 63.214 denúncias de imagens de abuso sexual infantil em 2025 (+19,3%)
-- **Onde foi utilizada:** documento de design (contexto do problema online)
+- **Onde foi utilizada:** pergunta 1, documento de design (contexto do problema online)
 
 ### B9 — Denúncias de crimes cibernéticos crescem 28% em 2025, mostra SaferNet
 
@@ -300,7 +300,7 @@ Datas de acesso conforme a pesquisa feita para o projeto entre 18 e 20/12/2026.
 - **Link ou identificação da fonte:** https://cvv.org.br
 - **Data de acesso:** 20/12/2026
 - **Informação utilizada:** ligar 188, gratuito e 24 horas, também por chat
-- **Onde foi utilizada:** tela para pais e professores
+- **Onde foi utilizada:** pergunta 2, tela para pais e professores
 
 ### B22 — SaferNet Canal de Ajuda
 
@@ -309,7 +309,7 @@ Datas de acesso conforme a pesquisa feita para o projeto entre 18 e 20/12/2026.
 - **Link ou identificação da fonte:** https://canaldeajuda.org.br
 - **Data de acesso:** 20/12/2026
 - **Informação utilizada:** atendimento por chat e e-mail, gratuito e confidencial, para crianças, jovens, pais e educadores
-- **Onde foi utilizada:** tela para pais e professores
+- **Onde foi utilizada:** pergunta 2, tela para pais e professores
 
 ### B23 — Instituto Teckids: proteção e denúncia
 
@@ -318,7 +318,7 @@ Datas de acesso conforme a pesquisa feita para o projeto entre 18 e 20/12/2026.
 - **Link ou identificação da fonte:** https://teckids.org.br/protecao-e-denuncia
 - **Data de acesso:** 20/12/2026
 - **Informação utilizada:** o instituto orienta e encaminha para serviços externos (190, 192, Disque 100) e não recebe denúncias
-- **Onde foi utilizada:** tela para pais e professores
+- **Onde foi utilizada:** pergunta 2, tela para pais e professores
 
 ### B24 — Análise própria de jogos do Roblox
 
