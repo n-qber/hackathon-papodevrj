@@ -24,7 +24,7 @@ O que foi entregue: um "Dia 1 na vila" jogável, com 6 missões encadeadas, fest
 
 ## Versão entregue
 
-**Identificação da versão:** a tag [`entrega`](https://github.com/n-qber/hackathon-papodevrj/tree/entrega), que aponta para o commit informado no e-mail de submissão.
+**Identificação da versão:** o commit informado no e-mail de submissão, que é o último commit da branch `main` (ver o [histórico de commits](https://github.com/n-qber/hackathon-papodevrj/commits/main)).
 
 Esta é a versão que acompanha o primeiro e-mail de submissão. Este repositório fica sem alterações e acessíveis de 21 a 25/12/2026, inclusive.
 
