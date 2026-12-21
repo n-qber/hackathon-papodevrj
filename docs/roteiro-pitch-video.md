@@ -18,13 +18,13 @@
 
 ## Prints do jogo
 
-Os slides 1 e 6 usam estes prints, que o README e as respostas também usam. Salvar em `docs/imagens/`:
+O slide 6 usa estes prints, que o README, as respostas e a página do projeto também usam. Estão em `docs/imagens/`, em JPG de 1736x804:
 
-1. `01-vila.png`: a vila vista de cima ou a praça com os personagens.
-2. `02-semaforo.png`: o manequim pintado na aula do semáforo.
-3. `03-davi.png`: o Davi no parque com o balão de pensamento.
-4. `04-celular.png`: o celular da Bia com Não, Bloquear e Denunciar.
-5. `05-ajuda.png`: a tela de ajuda com o Disque 100.
+1. `01-vila.jpg`: a vila vista de cima, com a praça, a escola e o posto de saúde.
+2. `02-semaforo.jpg`: o manequim pintado na aula do semáforo, 17/17.
+3. `03-davi.jpg`: o Davi no parque contando sobre o presente do tio, com o balão de pensamento.
+4. `04-celular.jpg`: o celular da Bia com o "Não" enviado e o botão Bloquear.
+5. `05-ajuda.jpg`: a tela de ajuda com o Disque 100 e o 190.
 
 ## Se não der tempo de gravar
 

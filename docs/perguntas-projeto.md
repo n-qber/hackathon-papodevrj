@@ -89,23 +89,23 @@ Usei o Claude (Anthropic) como assistente na pesquisa das fontes, no plano do jo
 
 **O resultado.** A Turma que Cuida é um jogo de vila no Roblox em que o jogador é sempre o amigo que ajuda, nunca a vítima.
 
-![A vila do jogo](imagens/01-vila.png)
+![A vila do jogo](imagens/01-vila.jpg)
 
 Na aula do semáforo, ele pinta um manequim e ganha os Óculos do Sinal, que mostram o sinal das situações: a consulta com a mãe junto fica verde, o presente com pedido de segredo fica vermelho.
 
-![Aula do semáforo](imagens/02-semaforo.png)
+![Aula do semáforo](imagens/02-semaforo.jpg)
 
 O Davi ganhou um presente do tio, que pediu segredo. O jogador escuta, leva o Davi à professora, que está sem tempo, e não desiste: vai até a enfermeira, que diz "a culpa não é sua".
 
-![O Davi conta sobre o presente](imagens/03-davi.png)
+![O Davi conta sobre o presente](imagens/03-davi.jpg)
 
 Um perfil oferece moedas do jogo em troca de foto, e o jogador ajuda a Bia a dizer não, bloquear, denunciar e contar para a mãe.
 
-![O celular da Bia](imagens/04-celular.png)
+![O celular da Bia](imagens/04-celular.jpg)
 
 O Disque 100 e o 190 ficam sempre a um toque. O jogo não tem chat livre, não mostra cena de abuso e não coleta relatos.
 
-![Tela de ajuda](imagens/05-ajuda.png)
+![Tela de ajuda](imagens/05-ajuda.jpg)
 
 **Próximos passos.** Validar as cenas com psicólogos infantis e com a SaferNet, testar com turmas de escola e construir a trilha para adolescentes, que já está pesquisada.
 
