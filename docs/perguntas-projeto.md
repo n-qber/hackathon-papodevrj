@@ -73,7 +73,7 @@ Usei o Claude (Anthropic) como assistente na pesquisa das fontes, no plano do jo
 
 **Resposta:**
 
-[PREENCHER: link do vídeo (YouTube não listado ou Google Drive aberto). O roteiro em slides está em [roteiro-pitch-video.md](roteiro-pitch-video.md). Se não houver vídeo, o descritivo abaixo é o pitch.]
+O pitch é o descritivo com prints abaixo.
 
 **Descritivo com prints**
 

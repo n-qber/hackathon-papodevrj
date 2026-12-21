@@ -3,10 +3,10 @@
 **Hackathon de Natal — Papo de Dev RJ · 2026**  
 **Tema:** Segurança Pública  
 **Participante:** Nicolas Queiroz Bertozzo  
-**Área de atuação:** [PREENCHER: sua área, por exemplo Desenvolvimento de jogos / Full Stack]  
-**Formato da entrega:** Jogo no Roblox (experiência jogável)  
-**Pitch:** [PREENCHER: link do vídeo de até 1min30] ou descritivo com prints no [documento complementar](docs/perguntas-projeto.md#4-faça-o-pitch-do-seu-projeto)  
-**Perfil para divulgação em caso de premiação:** [PREENCHER: link do perfil]
+**Área de atuação:** Estudante de Engenharia de Computação  
+**Formato da entrega:** Jogo para Roblox (arquivo do Roblox Studio)  
+**Pitch:** descritivo com prints no [documento complementar](docs/perguntas-projeto.md#4-faça-o-pitch-do-seu-projeto)  
+**Perfil para divulgação em caso de premiação:** https://linkedin.com/in/nqber
 
 ## Sobre o projeto
 
@@ -18,16 +18,15 @@ O que foi entregue: um "Dia 1 na vila" jogável, com 6 missões encadeadas, fest
 
 ## Acesso à entrega
 
-- **Jogo no Roblox:** [PREENCHER: link da experiência publicada no Roblox]
-- **Arquivo do jogo (Roblox Studio):** [`jogo/a-turma-que-cuida.rbxl`](jogo/) neste repositório
+- **Arquivo do jogo (Roblox Studio):** [`jogo/a-turma-que-cuida.rbxl`](jogo/) neste repositório. O jogo não foi publicado como experiência pública no Roblox; a avaliação é feita abrindo este arquivo no Roblox Studio, como explicado em [Como executar e testar](#como-executar-e-testar).
 
-**Código-fonte:** [este repositório](.) (scripts em Luau dentro do arquivo `.rbxl` e exportados em [`jogo/src/`](jogo/src/))
+**Código-fonte:** [este repositório](.) (os scripts em Luau ficam dentro do arquivo `.rbxl` e podem ser lidos no Explorer do Studio)
 
 ## Versão entregue
 
-**Identificação da versão:** [PREENCHER: link do commit enviado no e-mail, no formato https://github.com/n-qber/hackathon-papodevrj/commit/HASH]
+**Identificação da versão:** a tag [`entrega`](https://github.com/n-qber/hackathon-papodevrj/tree/entrega), que aponta para o commit informado no e-mail de submissão.
 
-Esta é a versão que acompanha o primeiro e-mail de submissão. O jogo publicado no Roblox e este repositório ficam sem alterações e acessíveis de 21 a 25/12/2026, inclusive.
+Esta é a versão que acompanha o primeiro e-mail de submissão. Este repositório fica sem alterações e acessíveis de 21 a 25/12/2026, inclusive.
 
 ## Funcionalidades e resultados
 
@@ -55,22 +54,17 @@ Esta é a versão que acompanha o primeiro e-mail de submissão. O jogo publicad
 
 ## Como executar e testar
 
-**Opção 1, jogar no Roblox (mais simples):**
+Não é preciso conta paga nem configuração.
 
-1. Abra o link do jogo na seção [Acesso à entrega](#acesso-à-entrega).
-2. Clique em Jogar. Funciona no computador e no celular.
-
-**Opção 2, abrir no Roblox Studio:**
-
-1. Instale o [Roblox Studio](https://create.roblox.com/) (gratuito).
+1. Instale o [Roblox Studio](https://create.roblox.com/) (gratuito, Windows ou Mac) e entre com uma conta Roblox.
 2. Baixe o arquivo [`jogo/a-turma-que-cuida.rbxl`](jogo/) deste repositório e abra no Studio (File > Open from File).
 3. Clique em **Play** (F5).
 
-O progresso do álbum só é salvo no jogo publicado, porque o Roblox exige o jogo publicado e "API Services" ligado para usar o DataStore. No Studio, as missões funcionam normalmente.
+No Studio, o progresso do álbum não fica salvo entre uma sessão e outra, porque o DataStore do Roblox só funciona em jogo publicado. As missões funcionam normalmente.
 
 ## Percurso para avaliação
 
-1. Entre no jogo e escolha o bichinho.
+1. Abra o jogo no Studio, aperte Play e escolha o bichinho.
 2. Siga a trilha de luz até a Bia e faça as missões 0 e 1: pinte o manequim e receba os Óculos do Sinal.
 3. Faça a missão 3 (o presente do Davi), que é o coração do jogo. Espere ver a professora sem tempo, a enfermeira acolhendo e o botão de ajuda piscando no fim.
 4. Faça a missão 4 (o celular da Bia). No fim, a tela de ajuda com o Disque 100 abre sozinha.
@@ -90,13 +84,11 @@ O projeto não usa variáveis de ambiente, chaves de API nem credenciais. Nenhum
 README.md                     Este documento
 docs/
   perguntas-projeto.md        As 4 perguntas respondidas, pitch e bibliografia
-  roteiro-pitch-video.md      Roteiro do vídeo de pitch (até 1min30)
   proposta-de-design.md       Documento de design: problema, pesquisa e princípios
   ajuda-disque-100.md         Texto da tela de ajuda e fontes oficiais conferidas
   imagens/                    Prints do jogo usados no pitch
 jogo/
-  a-turma-que-cuida.rbxl      Arquivo do jogo para o Roblox Studio
-  src/                        Scripts em Luau exportados do Studio
+  a-turma-que-cuida.rbxl      Arquivo do jogo para o Roblox Studio (com os scripts)
 ```
 
 ## Documentação complementar
