@@ -73,7 +73,9 @@ Usei o Claude (Anthropic) como assistente na pesquisa das fontes, no plano do jo
 
 **Resposta:**
 
-O pitch é o descritivo com prints abaixo.
+O pitch em vídeo (1min28, slides com narração) está no Google Drive: https://drive.google.com/file/d/1ZWJ2j-qaq3myxoLs2L6zqIk1SfgrD3Ah/view
+
+Abaixo, o mesmo pitch em texto, com prints do jogo.
 
 **Descritivo com prints**
 

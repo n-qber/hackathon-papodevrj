@@ -5,7 +5,7 @@
 **Participante:** Nicolas Queiroz Bertozzo  
 **Área de atuação:** Estudante de Engenharia de Computação  
 **Formato da entrega:** Jogo para Roblox (arquivo do Roblox Studio)  
-**Pitch:** descritivo com prints no [documento complementar](docs/perguntas-projeto.md#4-faça-o-pitch-do-seu-projeto)  
+**Pitch:** [vídeo de 1min28 no Google Drive](https://drive.google.com/file/d/1ZWJ2j-qaq3myxoLs2L6zqIk1SfgrD3Ah/view) (com o descritivo e os prints no [documento complementar](docs/perguntas-projeto.md#4-faça-o-pitch-do-seu-projeto))  
 **Perfil para divulgação em caso de premiação:** https://linkedin.com/in/nqber
 
 ## Sobre o projeto
